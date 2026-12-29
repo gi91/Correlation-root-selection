@@ -1,0 +1,19 @@
+\begin{table}[htbp]\centering\small
+\caption{FRED-MD, 62,464 forecasts per window. MSE: median across targets of the stump MSE relative to marginal correlation on the original panel. Other columns: percentage of forecasts in which the economic group of the root differs from that chosen by the same rule on the original panel; for copies, the larger of the PAYEMS and HOUST designs.}
+\label{tab:fred}
+\begin{tabular}{rlrrrr}\toprule
+$n$ & Rule & MSE & Exact copies & Near copies & Representatives \\
+\midrule
+60 & Marginal & 1.000 & 0.0 & 0.8 & 3.4 \\
+60 & NCI & 1.000 & 10.4 & 11.4 & 9.4 \\
+60 & Filtered & 1.005 & 23.3 & 22.8 & 24.3 \\
+60 & Balanced NCI & 0.998 & 0.0 & 9.9 & 7.1 \\
+60 & Balanced filter & 1.012 & 0.0 & 23.2 & 18.1 \\
+\addlinespace
+120 & Marginal & 1.000 & 0.0 & 0.5 & 2.3 \\
+120 & NCI & 1.009 & 9.2 & 9.9 & 7.6 \\
+120 & Filtered & 1.031 & 10.9 & 10.9 & 21.3 \\
+120 & Balanced NCI & 1.011 & 0.0 & 9.5 & 5.3 \\
+120 & Balanced filter & 1.018 & 0.0 & 11.6 & 13.8 \\
+\bottomrule\end{tabular}
+\end{table}

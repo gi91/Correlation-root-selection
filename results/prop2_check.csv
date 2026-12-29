@@ -1,0 +1,12 @@
+quantity,value
+random block designs checked,42577
+closed-form mismatches,0
+eigenvalue bounds hold,True
+example: nu_1,4.9375
+example: mu_+(entry m),5.224855486500774
+example: copies for filtered root to move (K=1),3
+example: floor(nu_1),4
+example: NCI reversal threshold m >,7.632026627218934
+example: g_A at entry,1.106976978666884
+"paper example (4+4, K=2): sup_m g_A",1.1094795284747636
+paper example: rho_1/rho_2,1.5384615384615383
