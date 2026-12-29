@@ -3,7 +3,6 @@
 Replication package for
 
 > Riso, L. and Zoia, M. G. *Precision and robustness of correlation-based root selection in regression trees.*
-> Submitted to *Economics Letters*.
 
 It reproduces every table, figure and number of the letter and of its Supplementary Material from the code in `code/`
 and one public data file, and checks 258 displayed numbers against the results.
